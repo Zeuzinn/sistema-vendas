@@ -1,0 +1,22 @@
+# Bytecode do Python
+*.pyc
+*.pyo
+__pycache__/
+
+# Ambiente virtual
+venv/
+*.env
+
+# Arquivos de configuração do IDE (Ex: VS Code, PyCharm)
+.vscode/
+.idea/
+
+# Arquivos de log
+*.log
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Arquivo de persistência de dados
+data/vendas.csv
